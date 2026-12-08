@@ -3,7 +3,7 @@
 A personal portfolio website for **M Hasini Reddy**, a B.Tech Computer Science and Engineering student at Amrita Vishwa Vidyapeetham, working across AI/ML, NLP, federated learning and full-stack development.
 
 ## Sections
-
+c
 | Section | What it shows |
 |---|---|
 | Home | Introduction, social links and animated hero |
